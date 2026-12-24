@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0284c7&fontColor=ffffff&height=200&section=header&text=Ayoub%20code&fontSize=52&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%7C%20Desktop%20%7C%20Automation&descAlignY=58" width="100%" alt="Ayoub code Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0c4a6e,100:0284c7&fontColor=f8fafc&height=200&section=header&text=Ayoub%20code&fontSize=52&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%7C%20Desktop%20%7C%20Automation&descAlignY=58" width="100%" alt="Ayoub code Header Banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;Desktop+Apps+with+Tauri%2C+Electron+%26+C%23+(.NET);Web+%26+Mobile+with+React%2C+Next.js+%26+React+Native;Python+Automation+%26+Voice+Assistants" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=860&lines=Full-Stack+Developer;Desktop+Apps+with+Tauri%2C+Electron+%26+C%23+(.NET);Web+%26+Mobile+with+React%2C+Next.js+%26+React+Native;Python+Automation+%26+Voice+Assistants" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -49,21 +49,10 @@
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 Animated GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AyoubAlmhedwe&show_icons=true&theme=tokyonight&hide_border=true" alt="AyoubAlmhedwe's GitHub Stats" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyoubAlmhedwe&layout=compact&theme=tokyonight&hide_border=true" alt="AyoubAlmhedwe's Top Languages" height="175" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=AyoubAlmhedwe&theme=tokyonight&hide_border=true" alt="AyoubAlmhedwe's GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyoubAlmhedwe&theme=tokyo-night&hide_border=true" width="95%" alt="AyoubAlmhedwe's Contribution Activity Graph" />
-
+  <img src="./assets/animated-stats.svg" width="100%" alt="Animated GitHub Stats and Top Languages" />
 </div>
 
 ---
@@ -71,11 +60,7 @@
 ### 🐍 Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AyoubAlmhedwe/AyoubAlmhedwe/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AyoubAlmhedwe/AyoubAlmhedwe/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AyoubAlmhedwe/AyoubAlmhedwe/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AyoubAlmhedwe/AyoubAlmhedwe/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:0f172a,50:0f766e,100:0284c7&height=100" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:0f172a,50:0c4a6e,100:0284c7&height=100" width="100%" alt="Footer Wave" />

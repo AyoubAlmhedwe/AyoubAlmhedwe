@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-label="AyoubAlmhedwe Animated GitHub Stats">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      .panel { fill: url(#bgGrad); stroke: #1e293b; stroke-width: 1.5; }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        fill: #f8fafc;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        fill: #94a3b8;
+      }
+      .stat-val {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 22px;
+        font-weight: 800;
+        fill: #f8fafc;
+        text-anchor: middle;
+      }
+      .stat-lbl {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #94a3b8;
+        text-anchor: middle;
+      }
+      .lang-name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        fill: #e2e8f0;
+      }
+      .lang-pct {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11.5px;
+        font-weight: 600;
+        fill: #94a3b8;
+        text-anchor: end;
+      }
+      .ring-bg { fill: none; stroke: #1e293b; stroke-width: 7; }
+      .ring-fg {
+        fill: none;
+        stroke-width: 7;
+        stroke-linecap: round;
+        transform-origin: center;
+      }
+      @keyframes drawRing1 {
+        from { stroke-dashoffset: 220; }
+        to { stroke-dashoffset: 48; }
+      }
+      @keyframes drawRing2 {
+        from { stroke-dashoffset: 220; }
+        to { stroke-dashoffset: 66; }
+      }
+      @keyframes drawRing3 {
+        from { stroke-dashoffset: 220; }
+        to { stroke-dashoffset: 84; }
+      }
+      @keyframes flamePulse {
+        0%, 100% { opacity: 0.7; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.12); }
+      }
+      @keyframes expandBar {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+      .ring1 { stroke-dasharray: 220; stroke-dashoffset: 48; animation: drawRing1 1.6s ease-out forwards; }
+      .ring2 { stroke-dasharray: 220; stroke-dashoffset: 66; animation: drawRing2 1.6s ease-out forwards; }
+      .ring3 { stroke-dasharray: 220; stroke-dashoffset: 84; animation: drawRing3 1.6s ease-out forwards; }
+      .flame { animation: flamePulse 2s ease-in-out infinite; transform-origin: 482px 62px; }
+      .bar { transform-box: fill-box; transform-origin: left center; animation: expandBar 1.4s ease-out forwards; }
+    </style>
+  </defs>
+
+  <!-- Left Panel: Contributions & Streak Rings -->
+  <rect class="panel" x="10" y="10" width="490" height="260" rx="16"/>
+  <text class="title" x="32" y="40">⚡ GitHub Activity &amp; Streaks</text>
+  <text class="subtitle" x="32" y="58">@AyoubAlmhedwe • Live Snapshot</text>
+
+  <!-- Subtle Glowing Streak Flame Badge -->
+  <g class="flame">
+    <rect x="424" y="26" width="58" height="24" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1"/>
+    <text x="453" y="42" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" text-anchor="middle">🔥 5d</text>
+  </g>
+
+  <!-- Ring 1: Total Contributions (71) -->
+  <g transform="translate(95, 148)">
+    <circle class="ring-bg" r="35"/>
+    <circle class="ring-fg ring1" r="35" stroke="url(#cyanGrad)" transform="rotate(-90)"/>
+    <text class="stat-val" y="7">71</text>
+    <text class="stat-lbl" y="56">Total Contributions</text>
+  </g>
+
+  <!-- Ring 2: Current / Longest Streak (5 / 6) -->
+  <g transform="translate(255, 148)">
+    <circle class="ring-bg" r="35"/>
+    <circle class="ring-fg ring2" r="35" stroke="url(#tealGrad)" transform="rotate(-90)"/>
+    <text class="stat-val" y="7">5 / 6</text>
+    <text class="stat-lbl" y="56">Current / Best Streak</text>
+  </g>
+
+  <!-- Ring 3: Commits Last Year (43) -->
+  <g transform="translate(415, 148)">
+    <circle class="ring-bg" r="35"/>
+    <circle class="ring-fg ring3" r="35" stroke="#38bdf8" transform="rotate(-90)"/>
+    <text class="stat-val" y="7">43</text>
+    <text class="stat-lbl" y="56">Commits (Last Year)</text>
+  </g>
+
+  <!-- Footer Note in Left Panel -->
+  <line x1="32" y1="230" x2="478" y2="230" stroke="#1e293b" stroke-width="1"/>
+  <text class="subtitle" x="32" y="250">Consistent daily commits across desktop, web &amp; automation repos</text>
+
+  <!-- Right Panel: Top Languages -->
+  <rect class="panel" x="516" y="10" width="354" height="260" rx="16"/>
+  <text class="title" x="538" y="40">💻 Top Languages</text>
+  <text class="subtitle" x="538" y="58">Most used across public repositories</text>
+
+  <!-- Python (44%) -->
+  <text class="lang-name" x="538" y="92">Python</text>
+  <text class="lang-pct" x="846" y="92">44%</text>
+  <rect x="538" y="99" width="308" height="8" rx="4" fill="#1e293b"/>
+  <rect class="bar" x="538" y="99" width="136" height="8" rx="4" fill="#3776ab"/>
+
+  <!-- PowerShell (22%) -->
+  <text class="lang-name" x="538" y="128">PowerShell</text>
+  <text class="lang-pct" x="846" y="128">22%</text>
+  <rect x="538" y="135" width="308" height="8" rx="4" fill="#1e293b"/>
+  <rect class="bar" x="538" y="135" width="68" height="8" rx="4" fill="#38bdf8"/>
+
+  <!-- HTML (16%) -->
+  <text class="lang-name" x="538" y="164">HTML</text>
+  <text class="lang-pct" x="846" y="164">16%</text>
+  <rect x="538" y="171" width="308" height="8" rx="4" fill="#1e293b"/>
+  <rect class="bar" x="538" y="171" width="50" height="8" rx="4" fill="#e34f26"/>
+
+  <!-- CSS (11%) -->
+  <text class="lang-name" x="538" y="200">CSS</text>
+  <text class="lang-pct" x="846" y="200">11%</text>
+  <rect x="538" y="207" width="308" height="8" rx="4" fill="#1e293b"/>
+  <rect class="bar" x="538" y="207" width="34" height="8" rx="4" fill="#2dd4bf"/>
+
+  <!-- Shell (7%) -->
+  <text class="lang-name" x="538" y="236">Shell</text>
+  <text class="lang-pct" x="846" y="236">7%</text>
+  <rect x="538" y="243" width="308" height="8" rx="4" fill="#1e293b"/>
+  <rect class="bar" x="538" y="243" width="22" height="8" rx="4" fill="#4ade80"/>
+</svg>
