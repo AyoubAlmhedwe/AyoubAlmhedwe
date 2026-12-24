@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="Ayoub code Tech Stack">
+  <defs>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#0f766e" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.35"/>
+    </linearGradient>
+    <style>
+      .card-bg {
+        fill: #111827;
+        stroke: #1e293b;
+        stroke-width: 1.5;
+        rx: 14;
+      }
+      .card-accent {
+        fill: none;
+        stroke: url(#cardGlow);
+        stroke-width: 1.5;
+        rx: 14;
+      }
+      .label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11.5px;
+        font-weight: 600;
+        fill: #e2e8f0;
+        text-anchor: middle;
+      }
+      .badge-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 800;
+        text-anchor: middle;
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 0.95; }
+      }
+      .f1 { animation: floatY 3.6s ease-in-out infinite 0.0s; }
+      .f2 { animation: floatY 3.6s ease-in-out infinite 0.22s; }
+      .f3 { animation: floatY 3.6s ease-in-out infinite 0.44s; }
+      .f4 { animation: floatY 3.6s ease-in-out infinite 0.66s; }
+      .f5 { animation: floatY 3.6s ease-in-out infinite 0.88s; }
+      .f6 { animation: floatY 3.6s ease-in-out infinite 1.10s; }
+      .f7 { animation: floatY 3.6s ease-in-out infinite 1.32s; }
+      .f8 { animation: floatY 3.6s ease-in-out infinite 1.54s; }
+      .glow-dot { animation: pulseGlow 2.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Row 1: HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tauri, Electron -->
+  <!-- 1. HTML5 -->
+  <g transform="translate(14, 14)">
+    <g class="f1">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <path d="M32 20h32l-3 35-13 4-13-4-3-35z" fill="#e34f26"/>
+      <path d="M48 23v33l10-3 2.4-30H48z" fill="#ef652a"/>
+      <path d="M38 30h20l-.5 5H43.5l.5 5h13l-1 11-8 2.5-8-2.5-.5-6h5l.3 3 3.2 1 3.2-1 .4-4H39l-1-14z" fill="#ffffff"/>
+      <text class="label" x="48" y="81">HTML5</text>
+    </g>
+  </g>
+
+  <!-- 2. CSS3 -->
+  <g transform="translate(122, 14)">
+    <g class="f2">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <path d="M32 20h32l-3 35-13 4-13-4-3-35z" fill="#1572b6"/>
+      <path d="M48 23v33l10-3 2.4-30H48z" fill="#33a9dc"/>
+      <path d="M38 30h20l-.5 5H48v4h9l-1 12-8 2.5-8-2.5-.5-6h5l.3 3 3.2 1 3.2-1 .4-4.5H39.5l-.5-5H48v-3.5H38.5L38 30z" fill="#ffffff"/>
+      <text class="label" x="48" y="81">CSS3</text>
+    </g>
+  </g>
+
+  <!-- 3. JavaScript -->
+  <g transform="translate(230, 14)">
+    <g class="f3">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <rect x="29" y="20" width="38" height="38" rx="7" fill="#f7df1e"/>
+      <text class="badge-text" x="52" y="51" font-size="18" fill="#111827">JS</text>
+      <text class="label" x="48" y="81">JavaScript</text>
+    </g>
+  </g>
+
+  <!-- 4. TypeScript -->
+  <g transform="translate(338, 14)">
+    <g class="f4">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <rect x="29" y="20" width="38" height="38" rx="7" fill="#3178c6"/>
+      <text class="badge-text" x="51" y="51" font-size="18" fill="#ffffff">TS</text>
+      <text class="label" x="48" y="81">TypeScript</text>
+    </g>
+  </g>
+
+  <!-- 5. React -->
+  <g transform="translate(446, 14)">
+    <g class="f5">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <g transform="translate(48, 39)" fill="none" stroke="#61dafb" stroke-width="2">
+        <ellipse rx="18" ry="7"/>
+        <ellipse rx="18" ry="7" transform="rotate(60)"/>
+        <ellipse rx="18" ry="7" transform="rotate(120)"/>
+        <circle r="3.4" fill="#61dafb" stroke="none"/>
+      </g>
+      <text class="label" x="48" y="81">React</text>
+    </g>
+  </g>
+
+  <!-- 6. Next.js -->
+  <g transform="translate(554, 14)">
+    <g class="f6">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <circle cx="48" cy="39" r="19" fill="#000000" stroke="#e2e8f0" stroke-width="1.5"/>
+      <path d="M41 48V30l16 20v-18" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="label" x="48" y="81">Next.js</text>
+    </g>
+  </g>
+
+  <!-- 7. Tauri -->
+  <g transform="translate(662, 14)">
+    <g class="f7">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <circle cx="42" cy="34" r="6" fill="#ffc131"/>
+      <path d="M31 44a14 14 0 0 1 20-16" fill="none" stroke="#ffc131" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="54" cy="45" r="6" fill="#24c8db"/>
+      <path d="M65 35a14 14 0 0 1-20 16" fill="none" stroke="#24c8db" stroke-width="3.2" stroke-linecap="round"/>
+      <text class="label" x="48" y="81">Tauri</text>
+    </g>
+  </g>
+
+  <!-- 8. Electron -->
+  <g transform="translate(770, 14)">
+    <g class="f8">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <g transform="translate(48, 39)" fill="none" stroke="#9feaf9" stroke-width="1.8">
+        <ellipse rx="18" ry="8" transform="rotate(30)"/>
+        <ellipse rx="18" ry="8" transform="rotate(-30)"/>
+        <circle r="3" fill="#9feaf9" stroke="none"/>
+        <circle cx="14" cy="-7" r="2.2" fill="#38bdf8" stroke="none"/>
+        <circle cx="-14" cy="7" r="2.2" fill="#38bdf8" stroke="none"/>
+      </g>
+      <text class="label" x="48" y="81">Electron</text>
+    </g>
+  </g>
+
+  <!-- Row 2: C#, .NET, Python, PostgreSQL, Git, GitHub, VS Code, Linux -->
+  <!-- 9. C# -->
+  <g transform="translate(14, 126)">
+    <g class="f2">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <polygon points="48,19 65,29 65,49 48,59 31,49 31,29" fill="#9b4f96"/>
+      <polygon points="48,19 65,29 48,39 31,29" fill="#a855f7" opacity="0.5"/>
+      <text class="badge-text" x="48" y="45" font-size="16" fill="#ffffff">C#</text>
+      <text class="label" x="48" y="81">C#</text>
+    </g>
+  </g>
+
+  <!-- 10. .NET -->
+  <g transform="translate(122, 126)">
+    <g class="f3">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <rect x="27" y="21" width="42" height="36" rx="9" fill="#512bd4"/>
+      <text class="badge-text" x="48" y="44" font-size="14" fill="#ffffff">.NET</text>
+      <text class="label" x="48" y="81">.NET</text>
+    </g>
+  </g>
+
+  <!-- 11. Python -->
+  <g transform="translate(230, 126)">
+    <g class="f4">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <path d="M47 21c-8 0-8 4-8 4v5h9v2H35s-6 0-6 8 5 8 5 8h4v-5s0-5 5-5h9s4 0 4-4v-9s0-4-9-4zm-4 3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z" fill="#3776ab"/>
+      <path d="M49 57c8 0 8-4 8-4v-5h-9v-2h13s6 0 6-8-5-8-5-8h-4v5s0 5-5 5h-9s-4 0-4 4v9s0 4 9 4zm4-3a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="#ffd343"/>
+      <text class="label" x="48" y="81">Python</text>
+    </g>
+  </g>
+
+  <!-- 12. PostgreSQL -->
+  <g transform="translate(338, 126)">
+    <g class="f5">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <path d="M48 22c-10 0-16 6-16 14 0 6 3 10 6 12v8c0 2 2 3 4 2l3-3c1 .3 2 .5 3 .5s2-.2 3-.5l3 3c2 1 4 0 4-2v-8c3-2 6-6 6-12 0-8-6-14-16-14z" fill="#336791"/>
+      <circle cx="42" cy="34" r="2.2" fill="#ffffff"/>
+      <circle cx="54" cy="34" r="2.2" fill="#ffffff"/>
+      <path d="M45 40c0 5 2 9 3 9s3-4 3-9" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      <text class="label" x="48" y="81">PostgreSQL</text>
+    </g>
+  </g>
+
+  <!-- 13. Git -->
+  <g transform="translate(446, 126)">
+    <g class="f6">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <rect x="33" y="24" width="30" height="30" rx="5" transform="rotate(45 48 39)" fill="#f05032"/>
+      <line x1="43" y1="30" x2="54" y2="41" stroke="#ffffff" stroke-width="2.4"/>
+      <line x1="47" y1="34" x2="47" y2="47" stroke="#ffffff" stroke-width="2.4"/>
+      <circle cx="47" cy="34" r="3" fill="#ffffff"/>
+      <circle cx="54" cy="41" r="3" fill="#ffffff"/>
+      <circle cx="47" cy="47" r="3" fill="#ffffff"/>
+      <text class="label" x="48" y="81">Git</text>
+    </g>
+  </g>
+
+  <!-- 14. GitHub -->
+  <g transform="translate(554, 126)">
+    <g class="f7">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <path d="M48 21a18 18 0 0 0-5.7 35.1c.9.2 1.2-.4 1.2-.9v-3.1c-5 1.1-6-2.4-6-2.4-.8-2.1-2-2.6-2-2.6-1.6-1.1.1-1.1.1-1.1 1.8.1 2.8 1.9 2.8 1.9 1.6 2.8 4.2 2 5.2 1.5.2-1.2.6-2 1.1-2.4-4-.5-8.2-2-8.2-8.9 0-2 .7-3.6 1.9-4.9-.2-.5-.8-2.3.2-4.8 0 0 1.5-.5 5 1.9a17.2 17.2 0 0 1 9 0c3.5-2.4 5-1.9 5-1.9 1 2.5.4 4.3.2 4.8 1.2 1.3 1.9 2.9 1.9 4.9 0 6.9-4.2 8.4-8.2 8.9.6.5 1.2 1.6 1.2 3.3v4.9c0 .5.3 1.1 1.2.9A18 18 0 0 0 48 21z" fill="#f8fafc"/>
+      <text class="label" x="48" y="81">GitHub</text>
+    </g>
+  </g>
+
+  <!-- 15. VS Code -->
+  <g transform="translate(662, 126)">
+    <g class="f8">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <path d="M57 21l8 4v28l-8 4-21-16 21-16zm-21 16l-6-5-3 2 6 5-6 5 3 2 6-5zm21-8l-10 8 10 8V29z" fill="#007acc"/>
+      <text class="label" x="48" y="81">VS Code</text>
+    </g>
+  </g>
+
+  <!-- 16. Linux -->
+  <g transform="translate(770, 126)">
+    <g class="f1">
+      <rect class="card-bg" width="96" height="96" rx="14"/>
+      <rect class="card-accent" width="96" height="96" rx="14"/>
+      <circle class="glow-dot" cx="84" cy="12" r="2.2" fill="#38bdf8"/>
+      <rect x="29" y="21" width="38" height="34" rx="6" fill="#1e293b" stroke="#fbbf24" stroke-width="1.6"/>
+      <path d="M37 33l6 5-6 5" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="46" y1="43" x2="57" y2="43" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round"/>
+      <text class="label" x="48" y="81">Linux</text>
+    </g>
+  </g>
+</svg>

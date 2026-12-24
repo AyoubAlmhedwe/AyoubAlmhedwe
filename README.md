@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Ayoub%20code&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%7C%20Desktop%20%7C%20Automation" width="100%" alt="Ayoub code Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0284c7&fontColor=ffffff&height=200&section=header&text=Ayoub%20code&fontSize=52&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%7C%20Desktop%20%7C%20Automation&descAlignY=58" width="100%" alt="Ayoub code Header Banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Desktop+Apps+with+Tauri%2C+Electron+%26+C%23+(.NET);Web+%26+Mobile+with+React%2C+Next.js+%26+React+Native;Python+Automation+%26+Voice+Assistants" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;Desktop+Apps+with+Tauri%2C+Electron+%26+C%23+(.NET);Web+%26+Mobile+with+React%2C+Next.js+%26+React+Native;Python+Automation+%26+Voice+Assistants" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=AyoubAlmhedwe&color=blueviolet&style=flat-square" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=AyoubAlmhedwe&color=0284c7&style=flat-square" alt="Profile Views" />
 <a href="https://github.com/AyoubAlmhedwe">
-  <img src="https://img.shields.io/badge/GitHub-AyoubAlmhedwe-181717?style=flat-square&logo=github" alt="GitHub Profile" />
+  <img src="https://img.shields.io/badge/GitHub-AyoubAlmhedwe-0f172a?style=flat-square&logo=github" alt="GitHub Profile" />
 </a>
 
 </div>
@@ -28,7 +28,7 @@
 ### 🧰 Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tauri,electron,cs,dotnet,py,postgres,git,github,vscode,linux&perline=8" alt="Tech Stack Icons" />
+  <img src="./assets/tech-stack.svg" width="100%" alt="Animated Tech Stack Icons" />
 </div>
 
 ---
@@ -40,10 +40,10 @@
     <img src="https://img.shields.io/badge/Echo__Smart--Python_Voice_Assistant-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Echo_Smart-" />
   </a>
   <a href="https://github.com/AyoubAlmhedwe/website">
-    <img src="https://img.shields.io/badge/website-Portfolio_Site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="website" />
+    <img src="https://img.shields.io/badge/website-Portfolio_Site-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="website" />
   </a>
   <a href="https://github.com/AyoubAlmhedwe/think-pro_website">
-    <img src="https://img.shields.io/badge/think--pro__website-Services_%26_Training-6366F1?style=for-the-badge&logo=react&logoColor=white" alt="think-pro_website" />
+    <img src="https://img.shields.io/badge/think--pro__website-Services_%26_Training-0284c7?style=for-the-badge&logo=react&logoColor=white" alt="think-pro_website" />
   </a>
 </div>
 
@@ -78,4 +78,4 @@
   </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=gradient&height=100" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:0f172a,50:0f766e,100:0284c7&height=100" width="100%" alt="Footer Wave" />
