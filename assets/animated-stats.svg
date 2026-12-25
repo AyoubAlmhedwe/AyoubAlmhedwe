@@ -103,7 +103,7 @@
   <g transform="translate(95, 148)">
     <circle class="ring-bg" r="35"/>
     <circle class="ring-fg ring1" r="35" stroke="url(#cyanGrad)" transform="rotate(-90)"/>
-    <text class="stat-val" y="7">71</text>
+    <text class="stat-val" y="7">48</text>
     <text class="stat-lbl" y="56">Total Contributions</text>
   </g>
 
@@ -119,7 +119,7 @@
   <g transform="translate(415, 148)">
     <circle class="ring-bg" r="35"/>
     <circle class="ring-fg ring3" r="35" stroke="#38bdf8" transform="rotate(-90)"/>
-    <text class="stat-val" y="7">43</text>
+    <text class="stat-val" y="7">46</text>
     <text class="stat-lbl" y="56">Commits (Last Year)</text>
   </g>
 
