@@ -96,7 +96,7 @@
   <!-- Subtle Glowing Streak Flame Badge -->
   <g class="flame">
     <rect x="424" y="26" width="58" height="24" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1"/>
-    <text x="453" y="42" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" text-anchor="middle">🔥 5d</text>
+    <text x="453" y="42" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" text-anchor="middle">🔥 0d</text>
   </g>
 
   <!-- Ring 1: Total Contributions (71) -->
@@ -111,7 +111,7 @@
   <g transform="translate(255, 148)">
     <circle class="ring-bg" r="35"/>
     <circle class="ring-fg ring2" r="35" stroke="url(#tealGrad)" transform="rotate(-90)"/>
-    <text class="stat-val" y="7">5 / 6</text>
+    <text class="stat-val" y="7">0 / 6</text>
     <text class="stat-lbl" y="56">Current / Best Streak</text>
   </g>
 
